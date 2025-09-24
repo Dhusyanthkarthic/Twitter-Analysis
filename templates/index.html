@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentiment Analysis and Depression Prediction</title>
+  <!-- Include Bootstrap CSS -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Add custom styles for gradient background -->
+  <style>
+    body {
+      background: linear-gradient(to right, #ffafbd, #ffc3a0); /* Example gradient colors */
+    }
+    .container {
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="mb-4">Sentiment Analysis and Depression Prediction</h1>
+    <form action="/predict" method="post">
+      <div class="form-group">
+        <label for="tweet">Enter your tweet:</label>
+        <input type="text" class="form-control" id="tweet" name="tweet" placeholder="Tweet text...">
+      </div>
+      <button type="submit" class="btn">Analyze Tweet</button>
+    </form>
+  </div>
+</body>
+</html>

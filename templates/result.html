@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis Result</title>
+  <!-- Include Bootstrap CSS -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Add custom styles for gradient background -->
+  <style>
+    body {
+      background: linear-gradient(to right, #ffafbd, #ffc3a0); /* Example gradient colors */
+    }
+    .container {
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="mb-4">Analysis Result</h1>
+    <p>Sentiment: {{ sentiment }}</p>
+    <p>Depression Type: {{ depression_type }}</p>
+    <p>Reason: {{ reason }}</p>
+    <a href="/" class="btn btn-primary">Back to Home</a>
+  </div>
+</body>
+</html>

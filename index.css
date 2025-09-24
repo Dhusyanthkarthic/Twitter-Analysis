@@ -1,0 +1,47 @@
+:root{
+    --white: #fff;
+    --black: #000;
+    --babypink: pink;
+    --pink: rgb(157, 103, 112);
+    --morepink: rgb(125, 31, 47);
+}
+
+body{
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container{
+    background-color: pink;
+    border-radius: 10px;
+    display: flex;
+    padding: 5rem;
+    border: none;
+    gap: 2%;
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+}
+
+.btns{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.output{
+    display: flex;
+    flex-direction: column;
+}
+
+.inpt-btn, .outpt-btn{
+    border: none;
+}
